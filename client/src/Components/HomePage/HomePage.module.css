@@ -1,0 +1,190 @@
+.wrapper {
+  min-height: 100vh;
+  padding: 40px;
+  background: radial-gradient(circle at top, #00d4ff, #3f5efb);
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+.form {
+  width: 100%;
+  max-width: 520px;
+  margin: 0 auto;
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(18px);
+  border-radius: 18px;
+  padding: 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.25);
+}
+
+.input {
+  padding: 12px 14px;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  outline: none;
+  background: rgba(255, 255, 255, 0.12);
+  color: #fff;
+  font-size: 14px;
+  transition: 0.2s ease;
+}
+
+.input::placeholder {
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.input:focus {
+  border-color: #00d4ff;
+  box-shadow: 0 0 0 3px rgba(0, 212, 255, 0.25);
+}
+
+/* FILE INPUT HIDE */
+input[type="file"] {
+  display: none;
+}
+
+/* FILE LABEL */
+.form label {
+  padding: 12px;
+  border-radius: 12px;
+  border: 1px dashed rgba(255, 255, 255, 0.5);
+  cursor: pointer;
+  text-align: center;
+  transition: 0.2s ease;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.form label:hover {
+  border-color: #00d4ff;
+  color: #fff;
+  transform: scale(1.01);
+}
+
+/* BUTTON */
+.button {
+  padding: 12px;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  font-weight: 600;
+  color: #fff;
+  background: linear-gradient(135deg, #00d4ff, #3f5efb);
+  transition: 0.2s ease;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+.button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.3);
+}
+
+.button:active {
+  transform: scale(0.98);
+}
+
+/* FEED */
+.feed {
+  width: 100%;
+  max-width: 700px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+/* CARD */
+.card {
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(18px);
+  border-radius: 18px;
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  transition: 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.25);
+}
+
+/* USER */
+.user {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.avatar {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #00d4ff, #3f5efb);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.title {
+  font-size: 18px;
+  font-weight: 600;
+  letter-spacing: 0.2px;
+}
+
+/* IMAGE */
+.image {
+  width: 100%;
+  max-height: 320px;
+  object-fit: cover;
+  border-radius: 14px;
+}
+
+input[file] {
+  display: none;
+}
+
+.choosenImage {
+  width: 400px;
+  height: 400px;
+  object-fit: cover;
+  border: none;
+  border-radius: 10px;
+  margin: 10px auto;
+}
+
+.userPostImage {
+  width: 400px;
+  height: 400px;
+  object-fit: cover;
+  border: none;
+  border-radius: 10px;
+  margin: 10px auto;
+}
+
+.actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 14px;
+}
+
+.actions button {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  color: #fff;
+  font-weight: 500;
+  transition: 0.2s;
+}
+
+.actions button:hover {
+  color: #00d4ff;
+  transform: scale(1.05);
+}
